@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: agentforge-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: agentforge
+      POSTGRES_USER: agentforge
+      POSTGRES_PASSWORD: agentforge_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - agentforge_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentforge -d agentforge"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  agentforge_postgres_data:

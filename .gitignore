@@ -1,0 +1,100 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.local.example
+*.bak
+*.orig
+*.swp
+*.backup
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Database volumes
+pgdata/
+
+# Testing / coverage
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*_tmp_*
+**/_tmp_*
+
+# Generated project artifacts / local verify dumps (never publish)
+build_outputs/
+
+# Frontend
+node_modules/
+.next/
+out/
+
+# Demo / screen recordings (publish via GitHub Release Assets, not git)
+*.mp4
+*.mov
+*.mkv
+*.webm
+演示视频*.mp4
+
+# Archives / one-off patches / local scratch (not part of the product)
+*.zip
+*.patch
+_local_archive/
+backup_*/
+_backup_*/
+backend_backup_*/
+*_patch/
+*_fix/
+*_fix_*/
+architect_fix_temp/
+agentforge_3_8_5/
+frontend_integration_fix/
+validator_fix/
+structured_output_fix_*/
+planner_raw_response.txt
+planner_response_diagnostic.json
+sandbox_diagnostic_report.json
+design_failure_report.json
+build_9b30c9dc_report.json
+/verified_*.json
+/verify_*.py
+/agentforge_offline_*.py
+/PATCH_NOTES*.md
+_handbook*/
+/_build_handbook.py
+/_build_interview_handbook.py
+/_enrich_handbook.py
+/_extract_*.py
+/_gen_*.py
+/_doc_extract.txt
+/_handbook_*.txt
+/AgentForge_*.docx
+docs/*.docx
+docs/*.pdf
+docs/DEMO_SCRIPT.md
+docs/*面试复习*
+docs/*面试手册*
+docs/releases/SHOWCASE_*.md
+docs/releases/DEPLOY_VERIFY.md
+docs/releases/deploy_verify_pytest.txt

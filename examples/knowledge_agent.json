@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "name": "enterprise_knowledge_agent",
+  "goal": "Answer employee questions using approved enterprise documents.",
+  "model": {
+    "provider": "openai_compatible",
+    "model": "configured-model",
+    "temperature": 0.2,
+    "max_output_tokens": 2048
+  },
+  "tools": [
+    {
+      "name": "search_knowledge",
+      "description": "Search approved enterprise knowledge sources.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "retrieval": {
+    "enabled": true,
+    "top_k": 5,
+    "rerank": true
+  },
+  "memory": {
+    "conversation_memory": true,
+    "long_term_memory": false
+  },
+  "runtime": {
+    "max_steps": 8,
+    "max_tool_calls": 8,
+    "timeout_seconds": 120,
+    "require_approval_for_side_effects": true
+  }
+}

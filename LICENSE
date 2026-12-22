@@ -1,0 +1,71 @@
+AgentForge Evaluation and Non-Commercial Source License
+Copyright (c) 2026 zwx (GitHub: zwx8)
+
+SPDX-License-Identifier: LicenseRef-AgentForge-NC-Evaluation
+
+================================================================================
+中文摘要（非正式译文，以英文正文为准）
+================================================================================
+
+本仓库源码公开，便于求职作品审阅、学习与本地复现。
+
+在未获得版权人书面许可前，您可以：
+  - 浏览、克隆、本地运行与调试；
+  - 用于个人学习、研究、技术面试评估与作品集展示引用（需保留版权声明）。
+
+在未获得版权人书面许可前，您不得：
+  - 将本软件或其实质衍生作品用于任何商业目的（含内部生产、对外售卖、
+    SaaS/云服务、向客户交付、商业咨询交付物中的未授权嵌入等）；
+  - 删除或篡改版权与许可声明后二次分发。
+
+商业授权、合作或例外许可：请通过 GitHub 仓库 Issues 或账户公开联系方式联系版权人。
+
+================================================================================
+English (binding text)
+================================================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute the Software for non-commercial
+purposes only, subject to the following conditions:
+
+1. Non-Commercial Use Only.
+   You may not use the Software, or any substantial portion or derivative of
+   it, for a Commercial Purpose without prior written permission from the
+   copyright holder. "Commercial Purpose" includes, without limitation:
+   selling the Software; offering it as a hosted/SaaS product; using it in
+   production to provide paid services; embedding it in client deliverables
+   for a fee; or internal business production use intended to generate
+   revenue or reduce commercial cost as a substitute for a licensed product.
+
+2. Evaluation, Learning, and Interview Use.
+   Viewing, cloning, local execution, study, research, portfolio citation,
+   and evaluation by prospective employers or interviewers are permitted,
+   provided this copyright notice and license are retained.
+
+3. Notices.
+   All copies or substantial portions of the Software must retain this
+   copyright notice and this license text.
+
+4. No Trademark Rights.
+   This license does not grant permission to use the name "AgentForge",
+   "zwx", or "zwx8" as a trademark for commercial branding without permission.
+
+5. Disclaimer.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+6. Commercial Licensing.
+   To request a commercial license or exception, contact the copyright holder
+   via the GitHub repository (https://github.com/zwx8/AgentForge) Issues or
+   the account's public contact channels.
+
+Note: A public repository improves portfolio discoverability; this license is
+chosen so visibility for hiring does not equal an unconditional grant of
+commercial rights. Enforceability still depends on jurisdiction and facts;
+keep secrets (API keys, private data) out of the repository regardless.

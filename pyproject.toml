@@ -1,0 +1,47 @@
+[project]
+name = "agentforge"
+version = "0.2.0"
+description = "An engineering platform for designing, generating, testing, and improving AI agents."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115,<1.0",
+    "uvicorn[standard]>=0.34,<1.0",
+    "pydantic>=2.10,<3.0",
+    "pydantic-settings>=2.7,<3.0",
+    "python-dotenv>=1.0,<2.0",
+    "sqlalchemy>=2.0,<3.0",
+    "alembic>=1.14,<2.0",
+    "psycopg[binary]>=3.2,<4.0",
+    "langgraph>=1.2,<2",
+    "openai>=3.65.0",
+    "httpx>=0.29.0",
+    "jsonschema>=4.23,<5.0",
+    "pypdf>=5,<7",
+    "python-docx>=1.1,<2",
+    "pyflakes>=3.2,<4.0",
+    "packaging>=24,<27",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9.0",
+    "httpx>=0.28,<1.0",
+    "ruff>=0.9,<1.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = ["postgres: requires the isolated PostgreSQL test database"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
